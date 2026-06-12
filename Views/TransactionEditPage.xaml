@@ -1,0 +1,20 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:FinansApp2.Model"
+             x:Class="FinansApp2.Views.TransactionEditPage" 
+             Title="İşlem Ekle/Düzenle"
+             >
+
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+        <Entry x:Name="DescEntry" Placeholder="Açıklama" />
+        <Entry x:Name="AmountEntry" Placeholder="Tutar" Keyboard="Numeric" />
+        <HorizontalStackLayout Spacing="10">
+            <Label Text="Gelir mi?" VerticalOptions="Center" />
+            <Switch x:Name="IncomeSwitch" />
+        </HorizontalStackLayout>
+        <DatePicker x:Name="TransDate" />
+        <Button Text="Kaydet" Clicked="OnSaveClicked" BackgroundColor="#512BD4" />
+    </VerticalStackLayout>
+
+</ContentPage>
